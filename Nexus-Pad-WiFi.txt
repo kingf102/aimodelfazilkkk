@@ -1,0 +1,64 @@
+NEXUS PAD 2.0     /     WINDOWS + ANDROID
+
+The phone is optional. A keyboard or gamepad works with Wi-Fi off.
+Nexus Pad is a controller for the Windows game, built for Android 8
+or later. Use landscape orientation. It stays on your local network.
+
+PAIR OVER WI-FI
+
+1. Install Nexus-Pad.apk on the phone. Only install your trusted copy.
+   If Android asks for permission to install an APK from your file
+   manager, you can revoke that permission once installation finishes.
+
+2. Join your own Wi-Fi network on the phone and PC. Alternatively,
+   enable the phone hotspot and join it on the PC. Mobile data may stay
+   off if your phone supports offline hotspots. A Wi-Fi router without
+   an internet connection works too. USB tethering is still supported.
+
+3. Launch the Windows game and press U in the garage. Use a trusted
+   private network. If Windows asks, allow access on private networks.
+
+4. Open Nexus Pad. The PC announces itself while the pairing screen is
+   open. Check that the detected PC address matches. Type the six digits
+   shown on the PC and tap Connect controller. When the local indicator
+   turns green, tap Go to Garage. The phone remembers the address.
+
+5. If the address stays blank or is wrong, type the address manually.
+   Tab on the PC cycles available network adapters and changes the code.
+   Use the address of the adapter that connects to the phone.
+
+DRIVING
+
+Tap Buttons to switch to tilt, or Tilt to return to buttons. Hold the
+phone in a comfortable steering position and tap the tilt gauge to
+recenter. Settings adjusts sensitivity and can reverse tilt direction.
+A gravity sensor or accelerometer is required for tilt.
+
+Hold Gas. Brake slows the car, then reverses. Tap Drift once above
+36 km/h to slide for 2.65 seconds. You may countersteer throughout.
+Tap Drift again or brake to finish early. Tap Nitro once to use the
+charge. A full tank turns it into a faster purple Surge. Tap again to
+save the rest. Hold Roll when taking off at a ramp. Hold Rear View to
+look behind. The center gauge shows speed, gear, charge and steering.
+
+The phone changes screens with the PC. Review your balance and vehicle
+price before buying. Use Settings for graphics, audio, tilt and camera
+options. Pause before leaving your phone. Use Disconnect in Settings
+to return to pairing. To stop accepting input on the PC, open the
+pairing screen in the garage with U and press X.
+
+TROUBLESHOOTING
+
+A lost signal releases all inputs and pauses an active race. Reconnect
+and choose Resume. If the address changed, pair again. If the phone
+switches to mobile data when there is no internet, choose to stay on
+your Wi-Fi network. Guest Wi-Fi may isolate devices. Use your own
+router, hotspot or USB tethering instead. No Bluetooth or USB debugging
+is required. Compatibility depends on Wi-Fi, firewall and device settings.
+
+The game accepts local input on UDP 39741. Discovery uses UDP 39742.
+Do not forward these ports to the internet. The PIN is for matching
+devices on a trusted LAN. Control packets are not encrypted. Android's
+internet permission is required for local sockets and the multicast
+permission helps the phone receive game announcements while pairing.
+No account, telemetry service or external controller server is used.

@@ -1,0 +1,119 @@
+NEXUS APEX SURGE   /   CHAMPIONSHIP                       WINDOWS x64
+
+INSTALLATION
+
+Extract Nexus-Windows.zip into a folder on a 64-bit Windows PC with
+OpenGL 3.3 support. Leave Nexus-Resources.zip closed. Choose one setup.
+
+  Entirely offline    Place Nexus-Resources.zip beside the EXE.
+                      If prompted, select Choose ZIP and pick that file.
+  One-time download   Launch the EXE and choose Download. The 31.36 MB
+                      pack downloads in three verified parts. Pause and
+                      resume keeps completed parts.
+
+Run Nexus-Championship.exe. No editor, browser or account is required.
+Allow 500 MB of local space for installation and temporary files.
+The PC build uses Godot 4.7.2 and is unsigned. Nexus-Pad.apk is optional.
+See Nexus-Pad-WiFi.txt for offline phone pairing. Press U in the garage.
+The game verifies and saves the encrypted car and track pack locally.
+You can disconnect from the internet after setup. Keep the original
+resource ZIP for reinstalling on a new PC without internet access.
+
+FIRST DRIVE
+
+You start with 1,000 coins and the Marlin selected. Press Enter to bring
+up the price, Enter to confirm, then Enter to start. Hold W through the
+countdown. Follow the racing line, aim for cyan nitro bottles and use
+Shift on straights. Tap F or Space once above 36 km/h for a 2.65 second
+drift. Steer into the bend and countersteer to control the slide. Brake
+or tap again to end early. Drift points earn a separate coin bonus.
+Tap Shift once to burn the charge or again to stop. A full tank fires
+purple Surge for extra thrust and top speed. Hard hits interrupt boosts.
+
+CAREER
+
+Tab opens the board. Use the arrow keys, Tab to change chapter, and
+Enter to select an unlocked level. A win earns three stars and opens
+the next level. Select Next Level on the victory screen to race again.
+If you need another car, the garage will show a qualifying model first.
+Retry any unlocked race as often as you like. Your best stars stay saved.
+
+Chapter           Minimum class    Finale car     Price in coins
+1  Ignition       A                Marlin                  1,000
+2  Redline        S1               Kestrel                 3,750
+3  After Dark     S2               Spectre                 9,850
+4  Apex Legends   X                Orion 1                14,000
+
+Save for the finale cars. Each can enter the other 19 levels in its
+chapter. The game will not sell you an upgrade you cannot afford.
+There are 24 cars, 80 levels and 240 stars to collect. The three courses
+are Solana Island, Alpine Circuit and Speed Straight. Events include
+pack races, duels, timed laps, nitro collection, top speed, drifting,
+jumps, skill chains, sprints and endurance. Finish the course even if
+you reach a solo target early. A test drive is a 60-second solo session
+on Solana Island. It pays nothing and cannot unlock levels.
+
+RESULTS
+
+Win or reach the displayed goal                           3 stars +500
+Second, third in a race of 4+, or 75% of a solo goal      2 stars +250
+All other finishes                                        1 star  +100
+First win in a level                                   +150 to +300
+Every 10 drift points, capped at 220 coins                         +1
+Each cyan bottle, capped at 96 coins                               +8
+Clean finish without a reset or major self-caused hit             +60
+Other banked skills, capped at 130 coins                     variable
+
+Timing events score your target time divided by your actual time.
+Finishing a race is required for a payout. Quitting or restarting a
+race before the finish does not award coins. A nitro pickup restores
+38 units up to 100. A full tank activates the more powerful Surge.
+Slipstreaming, overtakes, drifts and jumps also build nitro. Avoid
+hard contact to keep a skill chain. Dents reset when the race restarts.
+
+GARAGE
+
+A / D        Browse cars              B          All 24 cars
+Enter        Buy, confirm or race     Y          Test any car
+I            Buy a power upgrade      O          Buy a tire upgrade
+P            Paint color              V          Livery
+F            Wheel design             J          Driving setup
+Z            Favorite                 H          Driving assistance
+Ctrl         Hold to rev              U          Phone pairing
+Tab          Levels                   Esc        Back or exit
+Mouse        Drag the car to rotate it or click buttons
+
+Each of the three engine upgrades adds 3.6% of base top speed, 5.2% of
+power and 4% of acceleration. Each tire stage adds 5.5% of base grip.
+Power and tire purchases apply to one owned car. Paint, wheels, liveries
+and Road, Sprint, Grip or V-Max setups are free. Combustion cars blend
+real engine recordings with synthesized layers. Rev them for exhaust
+pops and flames. Electric cars use electric motor sounds.
+
+RACING
+
+W / S        Gas / brake, hold S to reverse        A / D     Steer
+F or Space   Tap to drift                          Shift     Nitro
+E            Hold at a ramp for a barrel roll      Q         Look back
+C            Camera, three taps for cockpit        Z / X     Look sideways
+K            Clear, rain or storm                  N         Day / night
+M            Track map                             Esc       Pause / resume
+R            Recover car, 2 s penalty              G         Garage while paused
+F1           HUD on / off                          F2        Mute
+F3           Performance / high quality            F11       Full screen
+T            Radio                                 G         Ghost in straight events
+
+On a standard controller, use the left stick, RT and LT to drive,
+RB for drift, A for boost, B at ramps, LB to look back, X to reset,
+Y for camera, Back for map and Start to pause. D-pad up changes weather
+and down switches night. Navigate menus with the D-pad, A and B.
+In the garage, up/down opens levels, Y tests, LB browses, RB tunes,
+X changes paint, RT revs and the two stick clicks buy power or tires.
+
+Saves are stored in %APPDATA%\Godot\app_userdata\Nexus Apex Championship.
+Career, garage, options and best straight runs save in encrypted files.
+Previous Championship profiles migrate on first load. Keep driver.key
+and the .sav and .bak files together when backing up or transferring a
+profile. Deleting the key makes the encrypted progress unreadable.
+The game has no cloud save. Never replace your previous installation
+before backing up the whole profile folder.
