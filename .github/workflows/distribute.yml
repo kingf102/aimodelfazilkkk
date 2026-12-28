@@ -1,0 +1,27 @@
+name: Publish offline downloads
+on:
+  push:
+    branches: [main]
+    paths: ['release.sha256']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble and check the two zip files
+        run: |
+          cat parts/Nexus-Resources.zip.* > Nexus-Resources.zip
+          cat parts/Nexus-Windows.zip.* > Nexus-Windows.zip
+          sha256sum --check --strict release.sha256
+          unzip -tq Nexus-Resources.zip
+          unzip -tq Nexus-Windows.zip
+      - name: Publish verified downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create wireless-2 Nexus-Resources.zip Nexus-Windows.zip Nexus-Pad.apk release.sha256 --target "$GITHUB_SHA" --title "Nexus Apex Championship · Offline edition" --notes "Extract Nexus-Windows.zip. For fully offline installation, place Nexus-Resources.zip next to Nexus-Championship.exe without extracting the resources. The Android pad is optional. See the included player guide and credits."
