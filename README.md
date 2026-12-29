@@ -2,25 +2,44 @@
 
 An offline arcade racer with 30 cars, eight chapters, 80 events and an optional Android controller. The Windows build uses Godot 4.7.2 and requires OpenGL 3.3.
 
-## [Version 5.2.0 · Skyline Causeway](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.2.0)
+## [Version 5.3.0 · Intercept](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.3.0)
 
 | Direct download | Size | Platform |
 | --- | ---: | --- |
-| [Nexus-Championship.exe](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.2.0/Nexus-Championship.exe) | 146.26 MB | Windows x64 |
-| [Nexus-Pad.apk](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.2.0/Nexus-Pad.apk) | 58 KB | Android 8+ |
+| [Nexus-Championship.exe](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.3.0/Nexus-Championship.exe) | 146.48 MB | Windows x64 |
+| [Nexus-Pad.apk](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.3.0/Nexus-Pad.apk) | 58 KB | Android 8+ |
 
 Download each file directly from the table above. The repository ZIP contains build data. After setup you can play offline. Internet access is needed for updates and the optional resource download.
 
 ## Update both devices
 
-In the 5.0 or 5.1 garage press **F5** and select **Update**. The game verifies the download, installs it and restarts. In Nexus Pad, tap **Updates** on the pairing screen, choose **Update** and confirm the Android installer. Existing cars, money, stars, certificates, replays and finish photos carry over. The resource pack is unchanged.
+In the 5.0, 5.1 or 5.2 garage press **F5** and select **Update**. The game verifies the download, installs it and restarts. In Nexus Pad, tap **Updates** on the pairing screen, choose **Update** and confirm the Android installer. Existing cars, money, stars, certificates, replays and finish photos carry over. The resource pack is unchanged.
+
+## Intercept
+
+Admin mode is removed in 5.3. A 5.2 profile keeps its current balance, cars, upgrades, stars, wins and gallery. The game restores normal purchase prices and unlocks events in order again.
+
+| Move | Keyboard | Nexus Pad |
+| --- | --- | --- |
+| Perfect start | Press **W** as the five lights change | Press **Gas** as the lights change on your PC |
+| Change gearbox | Press **G** during a race or **F7** on the Settings tab | During a race open **Settings → Game → Gears** |
+| Shift down or up | **Z** down and **X** up | Tap **− Gear** or **+ Gear** in manual mode |
+| Barrel roll | Hold **E** as you leave a ramp | Hold **Roll** at takeoff |
+| Air 360 | Tap **J** on the ramp or just after takeoff | Tap **360°** at takeoff |
+| Corkscrew | Combine **E** and **J** | Combine **Roll** and **360°** |
+
+Automatic is the default. Electric cars use a single gear. In manual mode the shift lights tell you when to change up. A well-timed upshift cuts the shift delay and adds a short burst of acceleration. The gearbox refuses a downshift that would over-rev the engine.
+
+In the air, complete your rotation and land straight on the road for a speed boost and nitro. Half the points for a clean stunt go straight to your score. The rest join your combo. Try **Y** in the garage to practice jumps on Solana without spending coins.
+
+Regular events have three timed sectors. The HUD shows your gap to your best time and the results page shows all three splits. The game tracks sector bests by car, event and assist setting. In drag events, **B** toggles the timing comparison.
 
 ## Skyline Causeway
 
 Start with a 720 m race against two rivals. The tenth race is 2.70 km. Courses get longer through event 79, followed by a police pursuit to the dock. The map, HUD and physical finish banner show the route for the current event.
 
 - New profiles open a short tutorial. Choose **Skip Tutorial** at the bottom or press **Esc**. Use **Settings → Tutorial** to return.
-- Steering responds sooner on the keyboard and phone. Assist starts off in 5.2. Tap keys for small adjustments. Ease off the throttle before tight bends, straighten up and use nitro on exit. Press **H** in the garage to toggle assist.
+- Steering responds sooner on the keyboard and phone. Assist starts off for new players. Tap keys for small adjustments. Ease off the throttle before tight bends, straighten up and use nitro on exit. Press **H** in the garage to toggle assist.
 - Rivals can hit you in the rear or side and turn your car. The shoulder has less braking and steering grip than the tarmac.
 - The game saves a random local ID on first launch for the current Windows profile. You can see its first six characters under **Settings**. Each Windows update uses a fresh temporary filename. Keep the EXE in a writable folder.
 
@@ -72,7 +91,7 @@ Review the price and your balance, confirm the starter car and press Enter to ra
 
 ## Last Ferry · Chapter 8, event 10
 
-A bank alarm brings three police cars to Solana. Take the wheel when the driver gets in, keep ahead of the capture meter and reach Cargo Dock 07 within 108 seconds. Hold the brake at the yellow lines to board the boat. If you get caught, press **R** to retry.
+Three patrol cars follow you from the bank. Three more wait on the shoulder, with a helicopter and dispatch calls tracking the chase. Watch for flashing lights and the left or right warning. Each interceptor commits to a lane, giving you a chance to move clear. Take the wheel when the driver gets in, keep moving to avoid capture and reach Cargo Dock 07 within 108 seconds. Hold the brake at the yellow lines to board the boat. If you get caught, press **R** to retry.
 
 Type your driver name on the PC after the escape and press **Enter**. Your certificate gets a gold frame in **Gallery** alongside the finish photos and stats for your new runs. Press **F8** in the garage, use the arrows and **Enter** to browse, or press **O** to open the folder containing your PNG.
 
@@ -97,4 +116,4 @@ The chase camera follows the slide. Tire marks, smoke, a live drift meter, and p
 In the PC garage, **F5** checks now and **F6** turns startup checks off or on. Accepted PC updates download, verify, install and restart the game. On the controller, open **Updates** from the pairing screen to change startup checks. Confirm Android’s installation prompts when updating.
 
 
-[Version 5.1.0](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.1.0) remains available for older installations.
+[All releases](https://github.com/kingf102/aimodelfazilkkk/releases)
