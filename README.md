@@ -2,22 +2,31 @@
 
 An offline arcade racer with 30 cars, eight chapters, 80 events and an optional Android controller. The Windows build uses Godot 4.7.2 and requires OpenGL 3.3.
 
-## [Version 5.1.0 · Race Replays](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.1.0)
+## [Version 5.2.0 · Skyline Causeway](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.2.0)
 
 | Direct download | Size | Platform |
 | --- | ---: | --- |
-| [Nexus-Championship.exe](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.1.0/Nexus-Championship.exe) | 146.24 MB | Windows x64 |
-| [Nexus-Pad.apk](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.1.0/Nexus-Pad.apk) | 58 KB | Android 8+ |
+| [Nexus-Championship.exe](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.2.0/Nexus-Championship.exe) | 146.26 MB | Windows x64 |
+| [Nexus-Pad.apk](https://github.com/kingf102/aimodelfazilkkk/releases/download/v5.2.0/Nexus-Pad.apk) | 58 KB | Android 8+ |
 
 Download each file directly from the table above. The repository ZIP contains build data. After setup you can play offline. Internet access is needed for updates and the optional resource download.
 
 ## Update both devices
 
-In the 5.0 garage press **F5** and select **Update**. The game verifies the download, installs it and restarts. In Nexus Pad, tap **Updates** on the pairing screen, choose **Update** and confirm the Android installer. Existing cars, money, stars, certificates and finish photos carry over. The resource pack is unchanged.
+In the 5.0 or 5.1 garage press **F5** and select **Update**. The game verifies the download, installs it and restarts. In Nexus Pad, tap **Updates** on the pairing screen, choose **Update** and confirm the Android installer. Existing cars, money, stars, certificates, replays and finish photos carry over. The resource pack is unchanged.
+
+## Skyline Causeway
+
+Start with a 720 m race against two rivals. The tenth race is 2.70 km. Courses get longer through event 79, followed by a police pursuit to the dock. The map, HUD and physical finish banner show the route for the current event.
+
+- New profiles open a short tutorial. Choose **Skip Tutorial** at the bottom or press **Esc**. Use **Settings → Tutorial** to return.
+- Steering responds sooner on the keyboard and phone. Assist starts off in 5.2. Tap keys for small adjustments. Ease off the throttle before tight bends, straighten up and use nitro on exit. Press **H** in the garage to toggle assist.
+- Rivals can hit you in the rear or side and turn your car. The shoulder has less braking and steering grip than the tarmac.
+- The game saves a random local ID on first launch for the current Windows profile. You can see its first six characters under **Settings**. Each Windows update uses a fresh temporary filename. Keep the EXE in a writable folder.
 
 ## Full race replays
 
-Finish a race in 5.1 and open **F8** in the garage. Pick the run using the arrows. Press **Enter** for playback or **P** for the photo. On the phone, open **Library**, then **Gallery**. Older 5.0 runs retain photos and results only.
+Finish a race in 5.1 or later and open **F8** in the garage. Pick the run using the arrows. Press **Enter** for playback or **P** for the photo. On the phone, open **Library**, then **Gallery**. Older 5.0 runs retain photos and results only.
 
 | Key | Replay control |
 | --- | --- |
@@ -33,8 +42,8 @@ The local replay records the drive from the starting grid to the finish, includi
 
 ## Garage and driving
 
-- Press **Q** to cycle Garage, Workshop, Driver and Settings. **L** cycles the wheel, front and rear views. The Driver tab includes full outfit and portrait views.
-- The Lyon 16 still costs the starting 1,000 coins. The other 29 cars now cost 2,475 to 89,500 coins. Press **Y** for a free test drive.
+- Press **Q** to cycle Garage, Workshop and Settings. **L** cycles the wheel, front and rear views. The driver appears in the Last Ferry finale.
+- The Lyon 16 still costs the starting 1,000 coins. The other 29 cars cost 2,475 to 89,500 coins. Press **Y** for a free test drive.
 - Contact accounts for body angle and resolves tight squeezes against barriers. Personal bests appear as timing comparisons, leaving every racing opponent on the road solid.
 - Look for tire tread, heated brake discs, suspension movement, wet glass, paint reflections and detailed rear plates on the six street cars.
 
@@ -71,7 +80,7 @@ Type your driver name on the PC after the escape and press **Enter**. Your certi
 
 - Eight chapters of ten events. A win advances your career. Three stars require a win, a clean drive and the event’s extra target. Review that target on the level board before racing.
 - Thirty cars with distinct engine sounds. The Lyon 16 hatchback costs the full 1,000 starting coins. Test any car with **Y**. First wins pay 500 plus bonuses, repeat wins pay 280 plus bonuses.
-- More grip and smoother steering. Faster rivals stay visible up close, and contact can shove them off line or spin them around. Time trial replays remain non-contact.
+- More grip and smoother steering. Faster rivals stay visible up close, and contact can shove them off line or spin them around. Personal bests appear as time comparisons.
 
 ## Drift controls
 
@@ -88,4 +97,4 @@ The chase camera follows the slide. Tire marks, smoke, a live drift meter, and p
 In the PC garage, **F5** checks now and **F6** turns startup checks off or on. Accepted PC updates download, verify, install and restart the game. On the controller, open **Updates** from the pairing screen to change startup checks. Confirm Android’s installation prompts when updating.
 
 
-[Version 5.0.0](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.0.0) remains available for older installations.
+[Version 5.1.0](https://github.com/kingf102/aimodelfazilkkk/releases/tag/v5.1.0) remains available for older installations.
