@@ -1,0 +1,30 @@
+name: Publish Nexus Causeway
+on:
+  push:
+    branches: [main]
+    paths: ['v52/publish.sha256']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconstruct and verify the Windows build and signed APK
+        run: |
+          cat v3/windows.zst.* | zstd -dc > base.exe
+          echo "5288c95740cb971e161ba1ee8184da352c78d5abad1d2d74d2b3ce1ac58d9640  base.exe" | sha256sum --check --strict
+          zstd -d -M512MB --patch-from=base.exe -c v52/windows.update.zst > Nexus-Championship.exe
+          sha256sum --strict --check v52/publish.sha256
+          unzip -tq Nexus-Pad.apk
+          printf '%s\n' Nexus-Championship.exe v5.2.0 "$(stat -c%s Nexus-Championship.exe)" "$(sha256sum Nexus-Championship.exe | cut -d' ' -f1)" > manifest
+          grep -F '<!-- Nexus-PC-SHA256 ' v52/notes.md | cut -d' ' -f3 | base64 -d > release.sig
+          openssl dgst -sha256 -verify v4/public-key.pem -signature release.sig manifest
+      - name: Release Windows game and Android controller
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v5.2.0 Nexus-Championship.exe Nexus-Pad.apk --target "$GITHUB_SHA" --latest --title "Nexus Apex Championship 5.2 · Skyline Causeway" --notes-file v52/notes.md
