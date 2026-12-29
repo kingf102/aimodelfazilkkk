@@ -1,0 +1,25 @@
+name: Release arcade driving build
+on:
+  push:
+    branches: [main]
+    paths: ['v3/publish.sha256']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare standalone PC game and phone controller
+        run: |
+          cat v3/windows.zst.* | zstd -dc > Nexus-Championship.exe
+          sha256sum --strict --check v3/publish.sha256
+          unzip -tq Nexus-Pad.apk
+      - name: Publish the two downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v3.0.0 Nexus-Championship.exe Nexus-Pad.apk --target "$GITHUB_SHA" --latest --title "Nexus Apex Championship 3.0 · Drift update" --notes-file v3/notes.md
